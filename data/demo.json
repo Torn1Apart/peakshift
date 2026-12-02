@@ -1,0 +1,568 @@
+{
+  "scenario": {
+    "site_limit_kw": 90,
+    "slots": [
+      {
+        "start": "2026-12-01T00:00:00+05:00",
+        "base_load_kw": 27.81,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T00:15:00+05:00",
+        "base_load_kw": 27.91,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T00:30:00+05:00",
+        "base_load_kw": 27.87,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T00:45:00+05:00",
+        "base_load_kw": 27.93,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T01:00:00+05:00",
+        "base_load_kw": 27.95,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T01:15:00+05:00",
+        "base_load_kw": 28.05,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T01:30:00+05:00",
+        "base_load_kw": 28.11,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T01:45:00+05:00",
+        "base_load_kw": 28.21,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T02:00:00+05:00",
+        "base_load_kw": 28.31,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T02:15:00+05:00",
+        "base_load_kw": 28.48,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T02:30:00+05:00",
+        "base_load_kw": 28.63,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T02:45:00+05:00",
+        "base_load_kw": 28.81,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T03:00:00+05:00",
+        "base_load_kw": 28.93,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T03:15:00+05:00",
+        "base_load_kw": 29.18,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T03:30:00+05:00",
+        "base_load_kw": 29.43,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T03:45:00+05:00",
+        "base_load_kw": 29.72,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T04:00:00+05:00",
+        "base_load_kw": 30.06,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T04:15:00+05:00",
+        "base_load_kw": 30.49,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T04:30:00+05:00",
+        "base_load_kw": 31.06,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T04:45:00+05:00",
+        "base_load_kw": 31.68,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T05:00:00+05:00",
+        "base_load_kw": 32.61,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T05:15:00+05:00",
+        "base_load_kw": 33.84,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T05:30:00+05:00",
+        "base_load_kw": 35.32,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T05:45:00+05:00",
+        "base_load_kw": 37.27,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T06:00:00+05:00",
+        "base_load_kw": 39.65,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T06:15:00+05:00",
+        "base_load_kw": 42.5,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T06:30:00+05:00",
+        "base_load_kw": 45.95,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T06:45:00+05:00",
+        "base_load_kw": 49.7,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T07:00:00+05:00",
+        "base_load_kw": 53.59,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T07:15:00+05:00",
+        "base_load_kw": 57.56,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T07:30:00+05:00",
+        "base_load_kw": 61.31,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T07:45:00+05:00",
+        "base_load_kw": 64.66,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T08:00:00+05:00",
+        "base_load_kw": 67.51,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T08:15:00+05:00",
+        "base_load_kw": 69.83,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T08:30:00+05:00",
+        "base_load_kw": 71.72,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T08:45:00+05:00",
+        "base_load_kw": 73.23,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T09:00:00+05:00",
+        "base_load_kw": 74.33,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T09:15:00+05:00",
+        "base_load_kw": 75.18,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T09:30:00+05:00",
+        "base_load_kw": 75.81,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T09:45:00+05:00",
+        "base_load_kw": 76.23,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T10:00:00+05:00",
+        "base_load_kw": 76.63,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T10:15:00+05:00",
+        "base_load_kw": 76.91,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T10:30:00+05:00",
+        "base_load_kw": 77.14,
+        "tariff_cents_per_kwh": 15
+      },
+      {
+        "start": "2026-12-01T10:45:00+05:00",
+        "base_load_kw": 77.35,
+        "tariff_cents_per_kwh": 15
+      },
+      {
+        "start": "2026-12-01T11:00:00+05:00",
+        "base_load_kw": 77.46,
+        "tariff_cents_per_kwh": 15
+      },
+      {
+        "start": "2026-12-01T11:15:00+05:00",
+        "base_load_kw": 77.53,
+        "tariff_cents_per_kwh": 15
+      },
+      {
+        "start": "2026-12-01T11:30:00+05:00",
+        "base_load_kw": 77.64,
+        "tariff_cents_per_kwh": 15
+      },
+      {
+        "start": "2026-12-01T11:45:00+05:00",
+        "base_load_kw": 77.66,
+        "tariff_cents_per_kwh": 15
+      },
+      {
+        "start": "2026-12-01T12:00:00+05:00",
+        "base_load_kw": 77.67,
+        "tariff_cents_per_kwh": 15
+      },
+      {
+        "start": "2026-12-01T12:15:00+05:00",
+        "base_load_kw": 77.73,
+        "tariff_cents_per_kwh": 15
+      },
+      {
+        "start": "2026-12-01T12:30:00+05:00",
+        "base_load_kw": 77.71,
+        "tariff_cents_per_kwh": 15
+      },
+      {
+        "start": "2026-12-01T12:45:00+05:00",
+        "base_load_kw": 77.69,
+        "tariff_cents_per_kwh": 15
+      },
+      {
+        "start": "2026-12-01T13:00:00+05:00",
+        "base_load_kw": 77.67,
+        "tariff_cents_per_kwh": 15
+      },
+      {
+        "start": "2026-12-01T13:15:00+05:00",
+        "base_load_kw": 77.5,
+        "tariff_cents_per_kwh": 15
+      },
+      {
+        "start": "2026-12-01T13:30:00+05:00",
+        "base_load_kw": 77.41,
+        "tariff_cents_per_kwh": 15
+      },
+      {
+        "start": "2026-12-01T13:45:00+05:00",
+        "base_load_kw": 77.25,
+        "tariff_cents_per_kwh": 15
+      },
+      {
+        "start": "2026-12-01T14:00:00+05:00",
+        "base_load_kw": 77.07,
+        "tariff_cents_per_kwh": 15
+      },
+      {
+        "start": "2026-12-01T14:15:00+05:00",
+        "base_load_kw": 76.84,
+        "tariff_cents_per_kwh": 15
+      },
+      {
+        "start": "2026-12-01T14:30:00+05:00",
+        "base_load_kw": 76.62,
+        "tariff_cents_per_kwh": 15
+      },
+      {
+        "start": "2026-12-01T14:45:00+05:00",
+        "base_load_kw": 76.23,
+        "tariff_cents_per_kwh": 15
+      },
+      {
+        "start": "2026-12-01T15:00:00+05:00",
+        "base_load_kw": 75.86,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T15:15:00+05:00",
+        "base_load_kw": 75.38,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T15:30:00+05:00",
+        "base_load_kw": 74.82,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T15:45:00+05:00",
+        "base_load_kw": 74.08,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T16:00:00+05:00",
+        "base_load_kw": 73.12,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T16:15:00+05:00",
+        "base_load_kw": 71.95,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T16:30:00+05:00",
+        "base_load_kw": 70.37,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T16:45:00+05:00",
+        "base_load_kw": 68.47,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T17:00:00+05:00",
+        "base_load_kw": 66.02,
+        "tariff_cents_per_kwh": 37
+      },
+      {
+        "start": "2026-12-01T17:15:00+05:00",
+        "base_load_kw": 63.24,
+        "tariff_cents_per_kwh": 37
+      },
+      {
+        "start": "2026-12-01T17:30:00+05:00",
+        "base_load_kw": 60.03,
+        "tariff_cents_per_kwh": 37
+      },
+      {
+        "start": "2026-12-01T17:45:00+05:00",
+        "base_load_kw": 56.5,
+        "tariff_cents_per_kwh": 37
+      },
+      {
+        "start": "2026-12-01T18:00:00+05:00",
+        "base_load_kw": 52.89,
+        "tariff_cents_per_kwh": 37
+      },
+      {
+        "start": "2026-12-01T18:15:00+05:00",
+        "base_load_kw": 49.09,
+        "tariff_cents_per_kwh": 37
+      },
+      {
+        "start": "2026-12-01T18:30:00+05:00",
+        "base_load_kw": 45.54,
+        "tariff_cents_per_kwh": 37
+      },
+      {
+        "start": "2026-12-01T18:45:00+05:00",
+        "base_load_kw": 42.35,
+        "tariff_cents_per_kwh": 37
+      },
+      {
+        "start": "2026-12-01T19:00:00+05:00",
+        "base_load_kw": 39.59,
+        "tariff_cents_per_kwh": 37
+      },
+      {
+        "start": "2026-12-01T19:15:00+05:00",
+        "base_load_kw": 37.24,
+        "tariff_cents_per_kwh": 37
+      },
+      {
+        "start": "2026-12-01T19:30:00+05:00",
+        "base_load_kw": 35.24,
+        "tariff_cents_per_kwh": 37
+      },
+      {
+        "start": "2026-12-01T19:45:00+05:00",
+        "base_load_kw": 33.7,
+        "tariff_cents_per_kwh": 37
+      },
+      {
+        "start": "2026-12-01T20:00:00+05:00",
+        "base_load_kw": 32.47,
+        "tariff_cents_per_kwh": 37
+      },
+      {
+        "start": "2026-12-01T20:15:00+05:00",
+        "base_load_kw": 31.51,
+        "tariff_cents_per_kwh": 37
+      },
+      {
+        "start": "2026-12-01T20:30:00+05:00",
+        "base_load_kw": 30.74,
+        "tariff_cents_per_kwh": 37
+      },
+      {
+        "start": "2026-12-01T20:45:00+05:00",
+        "base_load_kw": 30.14,
+        "tariff_cents_per_kwh": 37
+      },
+      {
+        "start": "2026-12-01T21:00:00+05:00",
+        "base_load_kw": 29.63,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T21:15:00+05:00",
+        "base_load_kw": 29.31,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T21:30:00+05:00",
+        "base_load_kw": 28.95,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T21:45:00+05:00",
+        "base_load_kw": 28.7,
+        "tariff_cents_per_kwh": 24
+      },
+      {
+        "start": "2026-12-01T22:00:00+05:00",
+        "base_load_kw": 28.51,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T22:15:00+05:00",
+        "base_load_kw": 28.41,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T22:30:00+05:00",
+        "base_load_kw": 28.23,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T22:45:00+05:00",
+        "base_load_kw": 28.13,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T23:00:00+05:00",
+        "base_load_kw": 28.12,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T23:15:00+05:00",
+        "base_load_kw": 27.98,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T23:30:00+05:00",
+        "base_load_kw": 27.95,
+        "tariff_cents_per_kwh": 11
+      },
+      {
+        "start": "2026-12-01T23:45:00+05:00",
+        "base_load_kw": 27.85,
+        "tariff_cents_per_kwh": 11
+      }
+    ],
+    "vehicles": [
+      {
+        "id": "EV-01",
+        "arrival_slot": 0,
+        "departure_slot": 28,
+        "energy_wh": 22000,
+        "max_kw": 11
+      },
+      {
+        "id": "EV-02",
+        "arrival_slot": 0,
+        "departure_slot": 28,
+        "energy_wh": 25000,
+        "max_kw": 11
+      },
+      {
+        "id": "EV-03",
+        "arrival_slot": 14,
+        "departure_slot": 38,
+        "energy_wh": 29000,
+        "max_kw": 11
+      },
+      {
+        "id": "EV-04",
+        "arrival_slot": 26,
+        "departure_slot": 52,
+        "energy_wh": 27000,
+        "max_kw": 11
+      },
+      {
+        "id": "EV-05",
+        "arrival_slot": 29,
+        "departure_slot": 52,
+        "energy_wh": 32000,
+        "max_kw": 11
+      },
+      {
+        "id": "EV-06",
+        "arrival_slot": 30,
+        "departure_slot": 58,
+        "energy_wh": 36000,
+        "max_kw": 11
+      },
+      {
+        "id": "EV-07",
+        "arrival_slot": 39,
+        "departure_slot": 63,
+        "energy_wh": 23500,
+        "max_kw": 11
+      },
+      {
+        "id": "EV-08",
+        "arrival_slot": 55,
+        "departure_slot": 77,
+        "energy_wh": 26000,
+        "max_kw": 11
+      },
+      {
+        "id": "EV-09",
+        "arrival_slot": 64,
+        "departure_slot": 88,
+        "energy_wh": 31500,
+        "max_kw": 11
+      },
+      {
+        "id": "EV-10",
+        "arrival_slot": 72,
+        "departure_slot": 96,
+        "energy_wh": 38000,
+        "max_kw": 11
+      }
+    ]
+  },
+  "forecast": {
+    "model": "Ridge regression",
+    "mae_kw": 1.6113,
+    "baseline_mae_kw": 3.7863,
+    "p90_coverage": 0.9353,
+    "training_days": 112,
+    "calibration_days": 21,
+    "test_days": 28
+  }
+}

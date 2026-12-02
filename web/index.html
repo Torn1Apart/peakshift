@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f5f8">
+  <title>PeakShift · План зарядки автопарка</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к плану зарядки</a>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="wordmark" href="/" aria-label="PeakShift, главная">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span>Peak<span class="brand-accent">Shift</span></span>
+      </a>
+      <nav class="section-nav" aria-label="Разделы">
+        <a href="#timeline">График</a>
+        <a href="#fleet">Автопарк</a>
+        <a href="#forecast">Прогноз</a>
+      </nav>
+      <button id="reset-demo" class="button button-quiet header-action" type="button" disabled>Восстановить демо</button>
+    </div>
+  </header>
+  <main class="page" id="main">
+    <section class="page-heading" aria-labelledby="page-title">
+      <div>
+        <p class="schedule-date" id="schedule-date">Загрузка сценария</p>
+        <h1 id="page-title">План зарядки автопарка</h1>
+        <p class="subtitle">Рассчитайте график с учётом нагрузки здания, тарифа и времени выезда.</p>
+      </div>
+      <form id="plan-form" class="plan-form">
+        <div>
+          <label for="site-limit">Лимит объекта</label>
+          <div class="input-with-unit">
+            <input id="site-limit" name="site-limit" type="number" min="1" max="10000" step="1" aria-label="Лимит объекта, кВт" required disabled>
+            <span aria-hidden="true">кВт</span>
+          </div>
+        </div>
+        <button id="calculate" class="button button-primary" type="submit" disabled>Рассчитать план</button>
+      </form>
+    </section>
+    <p id="plan-status" class="status" role="status">Загружаем демо…</p>
+    <div id="plan-error" class="error-banner" role="alert" hidden></div>
+
+    <div class="metrics" aria-label="Итоги расписания">
+      <div class="metric">
+        <span>Запланировано</span>
+        <strong id="delivered-value">—</strong>
+        <small id="requested-value">энергия на зарядку</small>
+      </div>
+      <div class="metric" id="unmet-metric">
+        <span>Дефицит энергии</span>
+        <strong id="unmet-value">—</strong>
+        <small id="unmet-note">к моменту выезда</small>
+      </div>
+      <div class="metric">
+        <span>Стоимость зарядки</span>
+        <strong id="cost-value">—</strong>
+        <small>по тарифам плана</small>
+      </div>
+    </div>
+
+    <section class="panel timeline" id="timeline" aria-labelledby="timeline-title">
+      <div class="panel-heading">
+        <div>
+          <h2 id="timeline-title">Нагрузка за сутки</h2>
+          <p>Консервативный прогноз здания и запланированная зарядка.</p>
+        </div>
+        <ul class="chart-legend" aria-label="Условные обозначения графика">
+          <li><span class="legend-swatch legend-base"></span> Здание, P90</li>
+          <li><span class="legend-swatch legend-ev"></span> Зарядка</li>
+          <li><span class="legend-swatch legend-cap"></span> Лимит</li>
+        </ul>
+      </div>
+      <div class="chart-wrap">
+        <canvas id="load-chart" role="img" aria-label="Диаграмма мощности по 15‑минутным интервалам. Ползунок под графиком показывает точные значения."></canvas>
+        <p id="chart-empty" class="chart-empty">График появится после расчёта.</p>
+      </div>
+      <div class="chart-slider">
+        <label for="slot-range">Интервал</label>
+        <input id="slot-range" type="range" min="0" max="95" value="0" step="1" disabled>
+      </div>
+      <div class="slot-detail" aria-label="Значения выбранного интервала">
+        <div><span>Время</span><strong id="selected-time">—</strong></div>
+        <div><span>Здание, P90</span><strong id="selected-base">—</strong></div>
+        <div><span>Зарядка</span><strong id="selected-charge">—</strong></div>
+        <div><span>Тариф</span><strong id="selected-tariff">—</strong></div>
+      </div>
+      <div class="slot-assignments" id="slot-assignments" hidden>
+        <span>На зарядке</span>
+        <ul id="selected-vehicles" aria-label="Машины на зарядке в выбранном интервале"></ul>
+      </div>
+    </section>
+
+    <section class="panel fleet" id="fleet" aria-labelledby="fleet-title">
+      <div class="panel-heading">
+        <div>
+          <h2 id="fleet-title">Автопарк</h2>
+          <p id="fleet-summary">Машины, которые нужно зарядить к выезду.</p>
+        </div>
+        <button id="add-vehicle" class="button button-outline" type="button" aria-controls="vehicle-form" aria-expanded="false" disabled>Добавить машину</button>
+      </div>
+      <form id="vehicle-form" class="vehicle-form" hidden>
+        <h3 id="vehicle-form-title">Новая машина</h3>
+        <div class="vehicle-fields">
+          <label>
+            Идентификатор
+            <input id="vehicle-id" name="vehicle-id" maxlength="64" required placeholder="EV-01">
+          </label>
+          <label>
+            Прибытие
+            <select id="vehicle-arrival" name="vehicle-arrival" required></select>
+          </label>
+          <label>
+            Выезд
+            <select id="vehicle-departure" name="vehicle-departure" required></select>
+          </label>
+          <label>
+            Зарядить, кВт·ч
+            <input id="vehicle-energy" name="vehicle-energy" type="number" min="0.25" max="1000" step="0.25" required>
+          </label>
+          <label>
+            Мощность, кВт
+            <input id="vehicle-power" name="vehicle-power" type="number" min="1" max="1000" step="1" required>
+          </label>
+        </div>
+        <p id="vehicle-error" class="field-error" role="alert" hidden></p>
+        <div class="vehicle-form-actions">
+          <button id="save-vehicle" class="button button-primary" type="submit">Сохранить</button>
+          <button id="cancel-vehicle" class="button button-quiet" type="button">Отмена</button>
+        </div>
+      </form>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Таблица автопарка">
+        <table>
+          <caption class="visually-hidden">Окна зарядки и план для каждой машины</caption>
+          <thead>
+            <tr>
+              <th scope="col">Машина</th>
+              <th scope="col">Окно</th>
+              <th scope="col">Нужно</th>
+              <th scope="col">Макс. мощность</th>
+              <th scope="col">По плану</th>
+              <th scope="col"><span class="visually-hidden">Действия</span></th>
+            </tr>
+          </thead>
+          <tbody id="vehicle-rows">
+            <tr><td colspan="6">Загружаем автопарк…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel forecast" id="forecast" aria-labelledby="forecast-title">
+      <div class="panel-heading">
+        <div>
+          <h2 id="forecast-title">Качество прогноза</h2>
+          <p id="forecast-description">Оценка на отложенных синтетических данных.</p>
+        </div>
+      </div>
+      <dl class="forecast-facts">
+        <div><dt>Средняя ошибка модели</dt><dd id="mae-value">—</dd></div>
+        <div><dt>Средняя ошибка базового прогноза</dt><dd id="baseline-value">—</dd></div>
+        <div><dt>Покрытие верхней границы P90</dt><dd id="coverage-value">—</dd></div>
+      </dl>
+    </section>
+  </main>
+</body>
+</html>

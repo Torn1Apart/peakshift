@@ -1,0 +1,66 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.envrc
+.netrc
+.pypirc
+.npmrc
+.aws/
+.ssh/
+.secrets/
+/.venv/
+/venv/
+/secrets/
+/credentials/
+credentials.json
+secrets.json
+auth.json
+id_rsa
+id_ed25519
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.kdbx
+
+# Python and Go cache, builds, and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+/bin/
+/dist/
+*.exe
+*.test
+coverage.out
+.coverage
+/htmlcov/
+/data/demo.generated.json
+*.log
+
+# Local editor files
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+
+# Personal project notes
+/docs/01-AI-HANDOFF.md
+/docs/02-OWNER-GUIDE.md
+/docs/03-FIRST-RUN.md
+/docs/04-IMPLEMENTATION-WALKTHROUGH.md
+/README.md
+
+# Local authentication and browser captures
+.git-credentials
+.gitconfig
+.github-token
+github_token.txt
+/.config/gh/hosts.yml
+/.gh/hosts.yml
+*.token
+*.har
