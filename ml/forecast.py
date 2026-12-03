@@ -124,7 +124,6 @@ def fit_model(rows: Sequence[Sequence[float]], targets: Sequence[float]) -> Ridg
     average_load = sum(targets) / count
     centered_targets = [target - average_load for target in targets]
     size = len(columns)
-    # Cholesky factorization of (XᵀX + λI), which is positive definite for λ > 0.
     lower = [[0.0] * size for _ in range(size)]
     for i in range(size):
         for j in range(i + 1):
